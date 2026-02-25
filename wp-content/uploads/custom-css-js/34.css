@@ -1,0 +1,76 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+.arrow-icon {
+    margin-top: -50px;
+}
+.hd-bg{
+    background: #ffffff;
+    z-index: 1;
+    position: relative;
+    padding: 0px 1rem
+}
+.form-outer br{
+    display: none;
+}
+.form-outer .wpcf7-text,
+.form-outer .wpcf7-textarea{
+    border: 0px!important;
+    border-bottom: solid 1px #cbd5e1!important;
+    padding:10px 0px!important;
+}
+.form-outer .wpcf7-textarea{
+    height: 100px!important;
+    resize:none;
+}
+.contact-btn{
+    text-align: center;
+}
+
+.wpcf7-not-valid-tip {
+    font-size: 12px!important;
+    position: absolute;
+    bottom: -24px;
+}
+.wpcf7 form .wpcf7-response-output {
+    margin: 0;
+    padding: 0.2em 1em;
+    border: 2px solid #00a0d2;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+
+@media (min-width: 767px) {
+.offer-card  .elementor-column-gap-narrow{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+    row-gap:3rem
+}
+.offer-card  .elementor-column-gap-narrow .elementor-col-10{
+    width:100%;
+}
+
+}
+
+.offer-card img{
+    max-height:80px
+}
+.offer-card a{text-decoration:none!important;}
+
+.offer-card a:hover{
+    color:#0486C7!important;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

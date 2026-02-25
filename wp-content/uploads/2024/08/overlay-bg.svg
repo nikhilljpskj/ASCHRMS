@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="448" height="649" viewBox="0 0 448 649">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.122"></stop>
+      <stop offset="0.359" stop-opacity="0.525"></stop>
+      <stop offset="1"></stop>
+    </linearGradient>
+  </defs>
+  <rect id="Rectangle_8" data-name="Rectangle 8" width="448" height="649" fill="url(#linear-gradient)"></rect>
+</svg>

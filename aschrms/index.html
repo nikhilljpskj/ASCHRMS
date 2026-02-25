@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Compare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="popup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cute+Font&family=Poppins:wght@1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script>
+        function validateForm() {
+  let x = document.forms["pop"]["phone"].value;
+  if (x == "") {
+    alert("Phone Number must be filled out");
+    return false;
+  }
+}
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header >
+           <!--navbar responsive start-->
+           <nav class="navbar">
+            <div class="navbar-container containers">
+                <input type="checkbox" name="" id="">
+                <div class="hamburger-lines">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </div>
+                <ul class="menu-items">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#overview">Overview</a></li>
+                    <li> <a href="#highlightss">Project Highlights</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#location">Location </a></li>
+                </ul>
+                <div class="logo"><img src="letscompare_logo.png"></div>
+            </div>
+        </nav>
+
+        <!--navbar responsive end-->
+        </header>
+        <main>
+            <div class="maincontainer">
+                <section class="bgimg-overlay" id="home">
+                    <div class="bgimg">
+                        <img src="skywalk.jpeg"> 
+                        <div class="bgimg-txt">
+                            <div class="left-bgimg-txt">
+                                <div id="left-info">
+                                    <div id="heading">
+                                        <h2>PRE-LEASED SPACES & HOTEL APPARTMENTS</h2>
+                                    </div>
+                                    <div id="highlights">
+                                        <h6 >KEY HIGHLIGHTS</h6>
+                                        <div id="highlight-items">
+                                            <div>
+                                                <span>12%</span>
+                                                <p>Assured Return</p>
+                                            </div>
+                                            <div>
+                                                <p>20 YEARS</p>
+                                                <span>LEASE GUARANTEE</span>
+                                            </div>
+                                            <div>
+                                                <span>&#8377 200/SqFeet</span>
+                                                <p>Assured Rent</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="table">
+                                        <div class="row">
+                                            <div class="col">
+                                                <div class="left">0 KM</div>
+                                                <div class="right">FROM DELHI</div>
+                                            </div>
+                                            <div class="col">
+                                                <div class="left">2</div>
+                                                <div class="right">UNITS PER FLOOR</div>
+                                            </div>
+                                            <div class="col">
+                                                <div class="left">4</div>
+                                                <div class="right">TOWERS ONLY</div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col">
+                                                <div class="left">9</div>
+                                                <div class="right">HOLE EXECUTIVE GOLF COURSE</div>
+                                            </div>
+                                            <div class="col">
+                                                <div class="left">24/7</div>
+                                                <div class="right">SECURITY &amp; POWER</div>
+                                            </div>
+                                            <div class="col">
+                                                <div class="left">17.5</div>
+                                                <div class="right">ACRES PROJECT AREA</div>
+                                            </div>
+                                        </div>
+                                        <!-- <table>
+                                            <tr>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">0 KM</span>
+                                                        <span class="right">FROM DELHI</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">2 </span>
+                                                        <span class="right">UNITS PER FLOOR</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">4</span>
+                                                        <span class="right">TOWERS ONLY</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">9</span>
+                                                        <span class="right">HOLE EXECUTIVE GOLF COURSE</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">24/7</span>
+                                                        <span class="right">SECURITY &amp; POWER 
+                                                        </span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="cont">
+                                                        <span class="left">17.5 </span>
+                                                        <span class="right">ACRES PROJECT AREA
+                                                        </span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table> -->
+                                    </div>
+                                    <!-- <div id="builder">
+                                        <p>Reputed Builder With Proven Track Record</p>
+                                        <p>Luxurious Apartments & Shops</p>
+                                    </div> -->
+                                </div>
+                            </div>
+                            <div class="right-bgimg-txt">
+                                <div id="form">
+                                    <form action="quickmail.php" method="post">
+                                        <span>Contact Us</span>
+                                        <p>Please enter the details below to get in touch with us !</p>
+                                        <input type="text" name="name" placeholder="Enter Your Name Here">
+                                        <input type="text" name="number" placeholder="Enter Your Mobile No. Here">
+                                        <input type="text" name="email" placeholder="Enter Your Email Here">
+                                        <button type="submit" name="submit">Submit</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>  
+                </section>
+                <div class="right-bgimg-form ">
+                    <div id="form">
+                        <div class="container-ss">
+                            <form action="quickmail.php" method="post">
+                                <span>Contact Us</span>
+                                <p>Please enter the details below to get in touch with us !</p>
+                                <input type="text" name="name" placeholder="Enter Your Name Here">
+                                <input type="text" name="number" placeholder="Enter Your Mobile No. Here">
+                                <input type="text" name="email" placeholder="Enter Your Email Here">
+                                <button type="submit" name="submit">Submit</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <section class="overview" id="overview">
+                  <div class="container-ss">
+                    <div id="overview-img">
+                        <div id="left-overview">
+                            <h2>OVERVIEW</h2>
+                            <p>We are the most trusted developer in North India, has come up with the most luxurious commercial project in Sector 94, Noida. We offer high-street retail spaces, multiplexes, shops, office spaces, a food court, and premium residences adorned with ultra-modern amenities.We develop a one-of-a-kind luxurious mixed-use development that offers seamless connectivity to prominent landmarks in Noida and Delhi. Designed with contemporary architecture, this exquisite project offers stunning views of the city. The high-end specifications, spectacular views, and excellent connectivity make it the most talked-about project in Noida.</p>
+                        </div>
+                        <div id="right-overview"><img src="product page 2.jpg" alt="overview-img"></div>
+                    </div>
+                  </div>                
+                </section>
+                <section class="main-highlights" id="highlightss">
+                    <div class="highlights-cards container-ss">
+                    <h2>PROJECT HIGHLIGHTS</h2>
+                    <div class="cards-highlights">
+                        <div class="card">
+                            <img src="escalator.png" alt="Escalators">
+                            <p>Escalators runningacross all levels</p>
+                        </div>
+                        <div class="card">
+                            <img src="city-hall.png" alt="Hall">
+                            <p>Central Atrium designed to hold large gatherings</p>
+                        </div>
+                        <div class="card">
+                            <img src="provision.png" alt="Provision">
+                            <p>Provision of wet points</p>
+                        </div>
+                        <div class="card">
+                            <img src="retail-store-icon-18.png" alt="Retail Store">
+                            <p>Level, Ground, 1st Floor & 2nd Floor Available For Retail.</p>
+                        </div>
+                        <div class="card">
+                            <img src="restaurant.png" alt="Restaurant">
+                            <p>Level 3: Entertainment & Food Court.</p>
+                        </div>
+                        <div class="card">
+                            <img src="supermarket.png" alt="Supermarket">
+                            <p>LGF: Parking+ Hypermarket</p>
+                        </div>
+                    </div>
+                    </div>
+                </section>
+                <section class="highlights-card" id="amenities">
+                    <div class="container-ss">
+                    <h2>PROPERTY AMENITIES</h2>
+                    <div class="cards-highlights">
+                        <div class="card">
+                            <img src="weightlifting.png" alt="Gym">
+                            <p>Gymnasium</p>
+                        </div>
+                        <div class="card">
+                            <img src="air-conditioning.png" alt="AC">
+                            <p>Centralized Air Conditioned</p>
+                        </div>
+                        <div class="card">
+                            <img src="video-camera.png" alt="Cinema">
+                            <p>PVR Cinema</p>
+                        </div>
+                        <div class="card">
+                            <img src="food-court.png" alt="Food Court">
+                            <p>Food Court</p>
+                        </div>
+                        <div class="card">
+                            <img src="dress.png" alt="Fashion">
+                            <p>Major Brands in Fashion & Lifestyle</p>
+                        </div>
+                        <div class="card">
+                            <img src="cyber-security.png" alt="Security">
+                            <p>24/7 Security</p>
+                        </div>
+                    </div>
+                </div>
+                </section>
+                <section class="location" id="location">
+                    <div class="container-ss">
+                    <h2>LOCATION ADVANTAGES</h2>
+                    <div class="location-img">
+                        <div class="left-loc">
+                            <ul>
+                                <li>Noida-Greater Noida Expressway - 5 mins* Drive                        </li>
+                                <li> Mahamaya Flyover - 15 mins* Drive</li>
+                                <li> Sector 18 Market - 20 mins* Drive</li>
+                                <li>Akshardham Temple - 30 mins* Drive</li>
+                                <li>Indira Gandhi International Airport - 45 mins* Drive</li>
+                            </ul>
+                        </div>
+                        <div class="right-loc"><img src="location-map.jpg" alt="Map"></div>
+                    </div>
+                </div>
+                </section>
+                
+   
+            </div>
+        </main>
+        <div class="popup">
+            <!-- <button id="close">&times;</button> -->
+            <div class="pop-form">
+            <img src="onload_head.png">
+             <span class="congrats">Congratulations!!</span>
+            </div>
+            <p style="font-size:18px; text-align:center">
+                Congrats You Have Won ₹500 Cash Back On Tata Sky</p>
+                <p class="pop-p">₹500</p>
+                Fill up your Mobile number to get this!!
+    
+     
+    
+     <div class="popup-form">
+        <form action="popupmail.php" method="post" name="pop" id="pop" onsubmit="return validateForm()">
+            <input type="number" pattern="[0-9]*" inputmode="numeric" name="phone" placeholder="To Claim ! Fill Up Your Mobile No.">
+  
+     <button type="submit" name="" class="popupbut">Submit</button>
+     
+     </div>
+    
+           <p style="font-size:18px; text-align:center">Offer valid for 30 minutes only</p>
+          
+        </div>
+        <!--Script-->
+        <script>
+            window.addEventListener("load", function(){
+setTimeout(
+function open(event){
+    document.querySelector(".popup").style.display = "block";
+},
+3000
+)
+});
+
+
+document.querySelector("#close").addEventListener("click", function(){
+document.querySelector(".popup").style.display = "none";
+});
+
+const form = document.getElementById("pop");
+form.addEventListener("submit", (event) => {
+event.preventDefault();
+// here you can show something on submit or do whatever you want
+});
+
+        </script>  
+        <footer>
+            <span>&#169 Copyright 2023 Let's Compare. All Rights Reserved.</span>
+        </footer>
+    </div>
+</body>
+</html>
